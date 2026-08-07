@@ -16,8 +16,8 @@ module.exports = {
 
   // Hero
   hero_caption: 'Contextfull',
-  hero_title: 'AI for your company.',
-  hero_subtitle: 'Turn training spend into real AI fluency. Full visibility into AI spend. Data privacy built in. BYOM — frontier, sovereign, or open source. Measurable ROI from day one.',
+  hero_title: 'From AI spend to AI returns.',
+  hero_subtitle: 'AI fluency for every team. FinOps for your AI spend. Model portability, not lock-in — frontier, sovereign, or open source.',
   hero_cta_primary: 'See the platform',
   hero_cta_secondary: 'Talk to us',
 
@@ -53,14 +53,14 @@ module.exports = {
   pillar_1_title: 'AI Fluency',
   pillar_1_desc: 'Prompts, skills and workflows from plain intent. Reusable by the whole team. Capability by doing, not by course.',
   pillar_2_label: '02',
-  pillar_2_title: 'AI Ops',
-  pillar_2_desc: 'One dashboard across all AI use. Cost and token-burn tracking by team and service. Best-value model for each job via semantic routing.',
+  pillar_2_title: 'AI FinOps',
+  pillar_2_desc: 'Cost and token burn tracked by team and service. Semantic routing to the best-value model for every job. One dashboard across all AI spend.',
   pillar_3_label: '03',
   pillar_3_title: 'AI Quality',
   pillar_3_desc: 'Anti-slop and anti-hallucination scoring on every artifact. Evals on everyday work — 16 dimensions, every output.',
   pillar_4_label: '04',
   pillar_4_title: 'AI Governance',
-  pillar_4_desc: 'ROI per artifact vs the human baseline. Authorized skills, models and spend controls. Audit-ready from day one.',
+  pillar_4_desc: 'Model portability, never lock-in — frontier, sovereign, or open source. Authorized skills, models and spend controls. ROI per artifact vs the human baseline, audit-ready from day one.',
 
   // Capabilities (kept for translation compatibility)
   capabilities_caption: 'Four capabilities',
@@ -72,13 +72,13 @@ module.exports = {
   capability_quality: 'AI Quality',
   capability_quality_desc: 'Anti-slop and anti-hallucination scoring. Every point traces back to a phrase you can see — never a black box.',
   capability_quality_product: 'Powered by Zero Slop',
-  capability_ops: 'AI Ops',
-  capability_ops_desc: 'One dashboard across all AI use. Cost tracking by team. Best-value model for each job via semantic routing.',
+  capability_ops: 'AI FinOps',
+  capability_ops_desc: 'Cost tracking by team and service. Best-value model for each job via semantic routing. One dashboard across all AI spend.',
   capability_ops_product: 'Shipping Q1 2027',
   capability_governance: 'AI Governance',
-  capability_governance_desc: 'ROI per artifact vs the human baseline. Authorized skills, models and spend controls. Audit-ready compliance.',
+  capability_governance_desc: 'Model portability, never lock-in. Authorized skills, models and spend controls. ROI per artifact vs the human baseline. Audit-ready compliance.',
   capability_governance_status: 'Shipping Q2 2027',
-  capability_visibility: 'AI Ops',
+  capability_visibility: 'AI FinOps',
   capability_visibility_desc: 'End-to-end visibility into every AI investment, outcome and cost. One dashboard, no black boxes.',
   capability_visibility_status: 'Shipping Q1 2027',
 
@@ -118,7 +118,7 @@ module.exports = {
   product_memory_label: 'Context Layer · Live',
 
   product_coming_soon: 'On the roadmap',
-  product_coming_soon_tagline: 'AI Ops & AI Governance',
+  product_coming_soon_tagline: 'AI FinOps & AI Governance',
   product_coming_soon_desc: 'Ops dashboard, cost routing and governance rails ship in the next 6–12 months.',
 
   // Surfaces
