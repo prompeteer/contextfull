@@ -31,7 +31,7 @@ module.exports = {
   problem_stat_3_label: 'of every AI dollar lost to rework',
   problem_stat_4: '8%',
   problem_stat_4_label: 'of US employees use AI daily',
-  problem_sources: 'Writer 2026 (n=2,400) · McKinsey 2025 (n=1,993) · Gallup US workforce panel',
+  problem_sources: 'Writer 2026 (n=2,400) · McKinsey 2026 (n=1,993) · Gallup US workforce panel',
 
   // Pain points
   pain_1_title: 'Paying for AI, using a sliver of it',

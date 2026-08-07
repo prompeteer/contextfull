@@ -67,7 +67,7 @@ function buildStructuredData(locale, page) {
     logo: 'https://contextfull.ai/images/logo.svg',
     description: t.meta_description,
     sameAs: [],
-    foundingDate: '2024',
+    foundingDate: '2026',
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
