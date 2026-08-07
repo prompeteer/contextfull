@@ -39,7 +39,20 @@
   <!-- Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://prompeteer.ai">
+  <link rel="dns-prefetch" href="https://prompeteer.ai">
   <link rel="preload" href="/css/styles.css" as="style">
+
+  <!-- Speculative prefetch: warm prompeteer.ai before the click -->
+  <script type="speculationrules">
+  {
+    "prefetch": [{
+      "source": "list",
+      "urls": ["https://prompeteer.ai/", "https://prompeteer.ai/knowledge", "https://prompeteer.ai/signal"],
+      "eagerness": "moderate"
+    }]
+  }
+  </script>
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

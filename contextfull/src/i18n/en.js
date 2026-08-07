@@ -47,11 +47,11 @@ module.exports = {
 
   // Platform section
   approach_caption: 'The platform',
-  approach_title: 'Four capabilities. One platform. One contract.',
-  approach_subtitle: 'They share the same context and the same scoring. Buy them from four vendors and you end up with four dashboards and no answer.',
+  approach_title: 'Four capabilities. One shared context.',
+  approach_subtitle: 'Every capability writes to the same context and scores on the same scale. Buy them from four vendors and you get four dashboards that never reconcile.',
   pillar_1_label: '01',
   pillar_1_title: 'AI Fluency',
-  pillar_1_desc: 'Prompts, skills and workflows from plain intent. Reusable by the whole team. Capability by doing, not by course.',
+  pillar_1_desc: 'Prompts, skills and workflows grounded in your own context, not generic templates. Teams get fluent by shipping real work — not by sitting through a course.',
   pillar_2_label: '02',
   pillar_2_title: 'AI FinOps',
   pillar_2_desc: 'Cost and token burn tracked by team and service. Semantic routing to the best-value model for every job. One dashboard across all AI spend.',
@@ -84,7 +84,7 @@ module.exports = {
 
   // Products section
   products_caption: 'Products',
-  products_title: 'The platform to get you there.',
+  products_title: 'Three products live today.',
   products_subtitle: '',
 
   product_prompeteer_name: 'Prompeteer',
@@ -107,7 +107,7 @@ module.exports = {
 
   product_signal_name: 'Signal',
   product_signal_tagline: 'The agentic enterprise, weekly',
-  product_signal_desc: 'Research, benchmarks, and real-world patterns from companies deploying agentic AI. No hype.',
+  product_signal_desc: 'Benchmarks and field notes from companies actually deploying agentic AI. No hype.',
   product_signal_link: 'Subscribe free',
   product_signal_label: 'Newsletter',
 
@@ -272,7 +272,7 @@ module.exports = {
   footer_privacy: 'Privacy policy',
   footer_terms: 'Terms of service',
   footer_cookies: 'Cookie policy',
-  footer_copyright: '© 2024 Contextfull. All rights reserved.',
+  footer_copyright: '© 2026 Contextfull. All rights reserved.',
 
   // Cookie consent
   cookie_message: 'We use cookies to improve your experience and analyze site traffic.',
