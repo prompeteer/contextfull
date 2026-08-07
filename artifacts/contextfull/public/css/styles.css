@@ -1258,142 +1258,145 @@ select.form-input {
   display: block;
   overflow: visible;
 }
-.hero-line {
+
+/* ── AI NETWORK GRAPHIC ── */
+.ai-network {
+  transform-origin: 0 0;
+  animation: ai-breathe 10s ease-in-out infinite;
+}
+
+/* Precise base rings */
+.ai-ring {
+  fill: none;
   stroke: var(--carbon);
-  stroke-width: 1.5;
-  fill: none;
-  vector-effect: non-scaling-stroke;
-}
-.hero-line-1 {
-  stroke-dasharray: 1800;
-  stroke-dashoffset: 1800;
-  animation: draw-rect 2.2s cubic-bezier(0.65, 0, 0.35, 1) 0.4s forwards;
-  opacity: 0.25;
-}
-.hero-line-2 {
-  stroke-dasharray: 1200;
-  stroke-dashoffset: 1200;
-  animation: draw-rect 1.9s cubic-bezier(0.65, 0, 0.35, 1) 0.8s forwards;
-  opacity: 0.18;
-}
-.hero-line-3 {
-  stroke-dasharray: 600;
-  stroke-dashoffset: 600;
-  animation: draw-rect 1.6s cubic-bezier(0.65, 0, 0.35, 1) 1.2s forwards;
-  opacity: 0.12;
-}
-.hero-line-4 {
-  fill: var(--accent);
-  stroke: none;
-  opacity: 0;
-  animation: fill-core 0.9s ease-out 1.8s forwards;
-}
-@keyframes draw-rect {
-  to { stroke-dashoffset: 0; }
-}
-@keyframes fill-core {
-  to { opacity: 0.4; }
-}
-
-/* layers drift at different depths — gives it dimension */
-.hero-layers .hero-line-1 { animation: draw-rect 2.2s cubic-bezier(0.65,0,0.35,1) 0.4s forwards, layer-drift-1 14s ease-in-out 3s infinite; }
-.hero-layers .hero-line-2 { animation: draw-rect 1.9s cubic-bezier(0.65,0,0.35,1) 0.8s forwards, layer-drift-2 11s ease-in-out 3s infinite; }
-.hero-layers .hero-line-3 { animation: draw-rect 1.6s cubic-bezier(0.65,0,0.35,1) 1.2s forwards, layer-drift-3 9s ease-in-out 3s infinite; }
-.hero-layers .hero-line { transform-origin: 250px 250px; transform-box: view-box; }
-@keyframes layer-drift-1 {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.012); }
-}
-@keyframes layer-drift-2 {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(0.985); }
-}
-@keyframes layer-drift-3 {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.02); }
-}
-
-/* core breathes and glows */
-.hero-core-group {
-  transform-origin: 250px 250px;
-  transform-box: view-box;
-  animation: core-breathe 5s ease-in-out 2.8s infinite;
-}
-@keyframes core-breathe {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.06); }
-}
-.hero-core-halo {
-  fill: none;
-  stroke: var(--accent);
   stroke-width: 1;
   opacity: 0;
-  animation: halo-in 1s ease-out 2.2s forwards, halo-shimmer 5s ease-in-out 3.2s infinite;
+  transform-origin: 0 0;
+  animation: ai-scale-in 2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
 }
-@keyframes halo-in { to { opacity: 0.25; } }
-@keyframes halo-shimmer {
-  0%, 100% { opacity: 0.25; }
-  50% { opacity: 0.45; }
+.ai-ring-1 { animation-delay: 0.1s; }
+.ai-ring-2 { animation-delay: 0.2s; }
+.ai-ring-3 { animation-delay: 0.3s; }
+.ai-ring-4 { animation-delay: 0.4s; }
+.ai-ring-5 { animation-delay: 0.5s; }
+
+/* Subtle radial spokes */
+.ai-spokes line {
+  stroke: var(--carbon);
+  stroke-width: 1;
+  opacity: 0.04;
 }
 
-/* echo pulses radiating out of the core */
-.hero-pulse {
-  fill: none;
-  stroke: var(--accent);
-  stroke-width: 1.25;
-  opacity: 0;
-  transform-origin: 250px 250px;
-  transform-box: view-box;
+/* Intersection polygons */
+.ai-poly {
+  fill: var(--accent);
+  fill-opacity: 0;
+  stroke: var(--carbon);
+  stroke-width: 1;
+  stroke-opacity: 0;
+  animation: ai-poly-in 3s ease-out 1s forwards;
 }
-.hero-pulse-1 { animation: pulse-out 6s cubic-bezier(0.25, 0.6, 0.4, 1) 2.6s infinite; }
-.hero-pulse-2 { animation: pulse-out 6s cubic-bezier(0.25, 0.6, 0.4, 1) 4.6s infinite; }
-.hero-pulse-3 { animation: pulse-out 6s cubic-bezier(0.25, 0.6, 0.4, 1) 6.6s infinite; }
-@keyframes pulse-out {
-  0%   { transform: scale(1); opacity: 0; }
-  8%   { opacity: 0.45; }
-  70%  { opacity: 0.06; }
-  100% { transform: scale(6.4); opacity: 0; }
-}
+.ai-poly-1 { animation-delay: 0.8s; }
+.ai-poly-2 { animation-delay: 1.1s; }
+.ai-poly-3 { animation-delay: 1.4s; }
 
-/* traveling highlights orbiting each layer */
-.hero-tracer {
+/* Racing tracers along the paths */
+.ai-tracer {
   fill: none;
   stroke: var(--accent);
-  stroke-width: 2;
+  stroke-width: 1.5;
   stroke-linecap: round;
   opacity: 0;
 }
-.hero-tracer-1 {
-  stroke-dasharray: 90 1710;
-  animation: tracer-fade 1s ease-out 2.8s forwards, tracer-orbit-1 16s linear 2.8s infinite;
+.ai-tracer-1 {
+  stroke-dasharray: 40 970;
+  animation: ai-fade-in 1s ease-out 2s forwards, ai-trace-1 12s linear 2s infinite;
 }
-.hero-tracer-2 {
-  stroke-dasharray: 60 1140;
-  animation: tracer-fade 1s ease-out 3.1s forwards, tracer-orbit-2 12s linear 3.1s infinite reverse;
+.ai-tracer-2 {
+  stroke-dasharray: 60 1065;
+  animation: ai-fade-in 1s ease-out 2.4s forwards, ai-trace-2 16s linear 2.4s infinite reverse;
 }
-.hero-tracer-3 {
-  stroke-dasharray: 36 564;
-  animation: tracer-fade 1s ease-out 3.4s forwards, tracer-orbit-3 9s linear 3.4s infinite;
-}
-@keyframes tracer-fade { to { opacity: 0.6; } }
-@keyframes tracer-orbit-1 { to { stroke-dashoffset: -1800; } }
-@keyframes tracer-orbit-2 { to { stroke-dashoffset: -1200; } }
-@keyframes tracer-orbit-3 { to { stroke-dashoffset: -600; } }
 
-/* compass ticks */
-.hero-tick {
+/* Vertex nodes */
+.ai-nodes circle {
+  fill: var(--bone);
   stroke: var(--carbon);
   stroke-width: 1;
   opacity: 0;
-  animation: tick-in 0.8s ease-out 2.4s forwards;
+  animation: ai-fade-in 1s ease-out 1.8s forwards;
 }
-@keyframes tick-in { to { opacity: 0.2; } }
 
-.hero-glow {
+/* Orbiting context packets */
+.ai-packet {
+  fill: var(--accent);
   opacity: 0;
-  animation: glow-in 1.6s ease-out 2s forwards;
+  animation: ai-fade-in 1s ease-out 2.2s forwards;
 }
-@keyframes glow-in { to { opacity: 1; } }
+.ai-orbit-group-1 { animation: ai-spin 20s linear infinite; }
+.ai-orbit-group-2 { animation: ai-spin-reverse 25s linear infinite; }
+.ai-orbit-group-3 { animation: ai-spin 15s linear infinite; }
+
+/* Generation core */
+.ai-core {
+  transform-origin: 0 0;
+  animation: ai-core-breathe 5s ease-in-out infinite;
+}
+.ai-core-ring {
+  fill: none;
+  stroke: var(--carbon);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+  opacity: 0.3;
+  animation: ai-spin 30s linear infinite;
+}
+.ai-core-hex {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  opacity: 0.8;
+  animation: ai-spin-reverse 15s linear infinite;
+}
+.ai-core-dot {
+  fill: var(--accent);
+  animation: ai-pulse 3s ease-in-out infinite;
+}
+
+/* Keyframes */
+@keyframes ai-scale-in {
+  0% { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1); opacity: 0.08; }
+}
+@keyframes ai-poly-in {
+  0% { fill-opacity: 0; stroke-opacity: 0; }
+  100% { fill-opacity: 0.025; stroke-opacity: 0.15; }
+}
+@keyframes ai-fade-in {
+  to { opacity: 1; }
+}
+@keyframes ai-trace-1 {
+  to { stroke-dashoffset: -1010; }
+}
+@keyframes ai-trace-2 {
+  to { stroke-dashoffset: -1125; }
+}
+@keyframes ai-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes ai-spin-reverse {
+  to { transform: rotate(-360deg); }
+}
+@keyframes ai-breathe {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.015) rotate(0.5deg); }
+}
+@keyframes ai-core-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+@keyframes ai-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.4); opacity: 1; }
+}
 
 /* keep hero copy readable above the mobile backdrop */
 @media (max-width: 767.98px) {
@@ -1402,16 +1405,19 @@ select.form-input {
   }
 }
 
-/* reduced motion: settle into the final composed state, no movement */
+/* reduced motion: static composed state */
 @media (prefers-reduced-motion: reduce) {
-  .hero-line-1, .hero-line-2, .hero-line-3 { animation: none; stroke-dashoffset: 0; }
-  .hero-line-4 { animation: none; opacity: 0.4; }
-  .hero-core-group, .hero-pulse, .hero-tracer, .hero-core-halo,
-  .hero-layers .hero-line, .hero-glow, .hero-tick { animation: none; }
-  .hero-core-halo { opacity: 0.25; }
-  .hero-glow { opacity: 1; }
-  .hero-tick { opacity: 0.2; }
-  .hero-anim-tilt { transform: none; transition: none; }
+  .ai-network, .ai-ring, .ai-poly, .ai-tracer, .ai-nodes circle, .ai-packet,
+  .ai-orbit-group-1, .ai-orbit-group-2, .ai-orbit-group-3,
+  .ai-core, .ai-core-ring, .ai-core-hex, .ai-core-dot, .hero-anim-tilt {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .ai-ring { opacity: 0.08; }
+  .ai-poly { fill-opacity: 0.025; stroke-opacity: 0.15; }
+  .ai-tracer { opacity: 0.6; }
+  .ai-nodes circle, .ai-packet { opacity: 1; }
 }
 
 /* ── ADOPTION BAR CHART ── */
