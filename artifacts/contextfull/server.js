@@ -9,6 +9,7 @@ const { languages, languageMap, localeCodes } = require('./src/i18n/languages');
 const { getTranslations } = require('./src/i18n/index');
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 3000;
 
 app.set('view engine', 'ejs');

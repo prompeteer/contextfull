@@ -1,0 +1,22 @@
+kind = "web"
+previewPath = "/"
+title = "Contextfull.ai"
+description = "Server-rendered marketing site for Contextfull.ai — context engineering meets domain expertise. Express + EJS with i18n, lead capture, newsletter subscription, and telemetry endpoints."
+version = "1.0.0"
+id = "artifacts/contextfull"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/", "/api/leads", "/api/consultations", "/api/subscribe", "/api/telemetry" ]
+localPort = 24301
+
+[services.development]
+run = "pnpm --filter @workspace/contextfull run dev"
+
+[services.production]
+run = "pnpm --filter @workspace/contextfull run start"
+
+[services.env]
+PORT = "24301"
+BASE_PATH = "/"

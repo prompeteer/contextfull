@@ -1,6 +1,7 @@
 {
-  "name": "contextfull",
+  "name": "@workspace/contextfull",
   "version": "1.0.0",
+  "private": true,
   "description": "Contextfull.ai — Context engineering meets domain expertise",
   "main": "server.js",
   "scripts": {
