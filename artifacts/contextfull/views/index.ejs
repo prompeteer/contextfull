@@ -2,101 +2,50 @@
 <section class="hero">
   <div class="hero-anim" aria-hidden="true">
     <div class="hero-anim-tilt">
-      <svg viewBox="-250 -250 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <radialGradient id="hero-glow" cx="0" cy="0" r="250" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="var(--accent, #c2410c)" stop-opacity="0.12"/>
-            <stop offset="50%" stop-color="var(--accent, #c2410c)" stop-opacity="0.04"/>
-            <stop offset="100%" stop-color="var(--accent, #c2410c)" stop-opacity="0"/>
-          </radialGradient>
-          <radialGradient id="core-glow" cx="0" cy="0" r="60" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="var(--accent, #c2410c)" stop-opacity="0.3"/>
+          <radialGradient id="hero-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="var(--accent, #c2410c)" stop-opacity="0.10"/>
+            <stop offset="60%" stop-color="var(--accent, #c2410c)" stop-opacity="0.03"/>
             <stop offset="100%" stop-color="var(--accent, #c2410c)" stop-opacity="0"/>
           </radialGradient>
         </defs>
 
-        <circle cx="0" cy="0" r="250" fill="url(#hero-glow)"/>
+        <circle class="hero-glow" cx="250" cy="250" r="240" fill="url(#hero-glow)"/>
 
-        <g class="ai-network">
-          <!-- Geometric Rings -->
-          <g class="ai-rings">
-            <circle r="45" class="ai-ring ai-ring-1" />
-            <circle r="90" class="ai-ring ai-ring-2" />
-            <circle r="135" class="ai-ring ai-ring-3" />
-            <circle r="180" class="ai-ring ai-ring-4" />
-            <circle r="225" class="ai-ring ai-ring-5" />
-          </g>
-
-          <!-- Radial Spokes -->
-          <g class="ai-spokes">
-            <line x1="0" y1="-225" x2="0" y2="225" />
-            <line x1="112.5" y1="-194.856" x2="-112.5" y2="194.856" />
-            <line x1="194.856" y1="-112.5" x2="-194.856" y2="112.5" />
-            <line x1="225" y1="0" x2="-225" y2="0" />
-            <line x1="194.856" y1="112.5" x2="-194.856" y2="-112.5" />
-            <line x1="112.5" y1="194.856" x2="-112.5" y2="-194.856" />
-          </g>
-
-          <!-- Intersecting Polygons (Context & Memory Maps) -->
-          <g class="ai-polygons">
-            <polygon points="67.5,-116.91 225,0 90,155.88 -45,77.94 -180,0 -67.5,-116.91" class="ai-poly ai-poly-1"/>
-            <polygon points="0,-225 116.91,-67.5 155.88,90 0,225 -77.94,45 -155.88,-90" class="ai-poly ai-poly-2"/>
-            <polygon points="0,-90 38.97,-22.5 77.94,45 0,45 -77.94,45 -38.97,-22.5" class="ai-poly ai-poly-3"/>
-          </g>
-
-          <!-- Active Tracers -->
-          <g class="ai-tracers">
-            <polygon points="67.5,-116.91 225,0 90,155.88 -45,77.94 -180,0 -67.5,-116.91" class="ai-tracer ai-tracer-1"/>
-            <polygon points="0,-225 116.91,-67.5 155.88,90 0,225 -77.94,45 -155.88,-90" class="ai-tracer ai-tracer-2"/>
-          </g>
-
-          <!-- Nexus Nodes -->
-          <g class="ai-nodes">
-            <!-- Poly 1 Nodes -->
-            <circle cx="67.5" cy="-116.91" r="2.5" />
-            <circle cx="225" cy="0" r="2.5" />
-            <circle cx="90" cy="155.88" r="2.5" />
-            <circle cx="-45" cy="77.94" r="2.5" />
-            <circle cx="-180" cy="0" r="2.5" />
-            <circle cx="-67.5" cy="-116.91" r="2.5" />
-            
-            <!-- Poly 2 Nodes -->
-            <circle cx="0" cy="-225" r="2.5" />
-            <circle cx="116.91" cy="-67.5" r="2.5" />
-            <circle cx="155.88" cy="90" r="2.5" />
-            <circle cx="0" cy="225" r="2.5" />
-            <circle cx="-155.88" cy="-90" r="2.5" />
-            
-            <!-- Poly 3 Nodes -->
-            <circle cx="0" cy="-90" r="2.5" />
-            <circle cx="38.97" cy="-22.5" r="2.5" />
-            <circle cx="77.94" cy="45" r="2.5" />
-            <circle cx="0" cy="45" r="2.5" />
-            <circle cx="-77.94" cy="45" r="2.5" />
-            <circle cx="-38.97" cy="-22.5" r="2.5" />
-          </g>
-
-          <!-- Data Packets in Orbit -->
-          <g class="ai-orbit-group-1">
-            <circle cx="135" cy="0" r="2" class="ai-packet"/>
-            <circle cx="-135" cy="0" r="2" class="ai-packet"/>
-          </g>
-          <g class="ai-orbit-group-2">
-            <circle cx="0" cy="-180" r="2" class="ai-packet"/>
-            <circle cx="0" cy="180" r="2" class="ai-packet"/>
-          </g>
-          <g class="ai-orbit-group-3">
-            <circle cx="90" cy="0" r="2" class="ai-packet"/>
-            <circle cx="-45" cy="77.94" r="2" class="ai-packet"/>
-          </g>
+        <!-- expanding echo pulses -->
+        <g class="hero-pulses">
+          <rect class="hero-pulse hero-pulse-1" x="215" y="215" width="70" height="70" rx="3"/>
+          <rect class="hero-pulse hero-pulse-2" x="215" y="215" width="70" height="70" rx="3"/>
+          <rect class="hero-pulse hero-pulse-3" x="215" y="215" width="70" height="70" rx="3"/>
         </g>
 
-        <!-- Generation Core -->
-        <g class="ai-core">
-          <circle r="55" fill="url(#core-glow)" />
-          <circle r="24" class="ai-core-ring" />
-          <polygon points="0,-16 13.856,-8 13.856,8 0,16 -13.856,8 -13.856,-8" class="ai-core-hex"/>
-          <circle r="3.5" class="ai-core-dot"/>
+        <!-- context layers -->
+        <g class="hero-layers">
+          <rect class="hero-line hero-line-1" x="25" y="25" width="450" height="450" rx="8"/>
+          <rect class="hero-line hero-line-2" x="100" y="100" width="300" height="300" rx="6"/>
+          <rect class="hero-line hero-line-3" x="175" y="175" width="150" height="150" rx="4"/>
+        </g>
+
+        <!-- traveling highlights along the layers -->
+        <g class="hero-tracers">
+          <rect class="hero-tracer hero-tracer-1" x="25" y="25" width="450" height="450" rx="8"/>
+          <rect class="hero-tracer hero-tracer-2" x="100" y="100" width="300" height="300" rx="6"/>
+          <rect class="hero-tracer hero-tracer-3" x="175" y="175" width="150" height="150" rx="4"/>
+        </g>
+
+        <!-- corner ticks -->
+        <g class="hero-ticks">
+          <path class="hero-tick" d="M250 12 v14"/>
+          <path class="hero-tick" d="M250 474 v14"/>
+          <path class="hero-tick" d="M12 250 h14"/>
+          <path class="hero-tick" d="M474 250 h14"/>
+        </g>
+
+        <!-- the core -->
+        <g class="hero-core-group">
+          <rect class="hero-core-halo" x="207" y="207" width="86" height="86" rx="5"/>
+          <rect class="hero-line hero-line-4" x="215" y="215" width="70" height="70" rx="3"/>
         </g>
       </svg>
     </div>
