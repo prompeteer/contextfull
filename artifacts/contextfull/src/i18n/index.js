@@ -20,9 +20,11 @@ function loadTranslations() {
 
 function getTranslations(locale) {
   loadTranslations();
-  if (translationCache[locale]) return translationCache[locale];
+  // Merge over English so any key missing from a locale falls back to English
+  // instead of rendering as undefined.
+  if (translationCache[locale]) return { ...en, ...translationCache[locale] };
   const baseLocale = locale.split('-')[0];
-  if (translationCache[baseLocale]) return translationCache[baseLocale];
+  if (translationCache[baseLocale]) return { ...en, ...translationCache[baseLocale] };
   return en;
 }
 
