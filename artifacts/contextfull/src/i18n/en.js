@@ -1,7 +1,7 @@
 module.exports = {
   // Meta
   meta_title: 'Contextfull — AI Governance, Operations and Fluency for the Midsized Enterprise',
-  meta_description: 'AI that knows your company. Fluency, ops, quality and governance in one platform — no Chief AI Officer, no AI engineering team required.',
+  meta_description: 'The AI platform for your company. Fluency, ops, quality and governance in one stack — measurable ROI from day one.',
   meta_keywords: 'AI governance, AI operations, AI fluency, AI quality, midsized enterprise, SMB AI, context engineering, AI ROI, AI platform, AI adoption',
 
   // Nav
@@ -16,8 +16,8 @@ module.exports = {
 
   // Hero
   hero_caption: 'Contextfull',
-  hero_title: 'AI for your company.',
-  hero_subtitle: 'Turn training spend into real AI fluency. Full visibility into AI spend. Data privacy built in. BYOM — frontier, sovereign, or open source. Measurable ROI from day one.',
+  hero_title: 'From AI spend to AI returns.',
+  hero_subtitle: 'AI fluency for every team. FinOps for your AI spend. Model portability, not lock-in — frontier, sovereign, or open source.',
   hero_cta_primary: 'See the platform',
   hero_cta_secondary: 'Talk to us',
 
@@ -39,7 +39,7 @@ module.exports = {
   pain_1_title: 'Paying for AI, using a sliver of it',
   pain_1_desc: 'Seats bought company-wide, adoption outside engineering at 27%. Super-users get 5× the productivity from the same platforms everyone else ignores.',
   pain_2_title: 'Nobody owns AI and no budget to hire someone who does',
-  pain_2_desc: 'A 400-person company has a COO and an IT lead. A Chief AI Officer is not on the org chart and never will be.',
+  pain_2_desc: 'Midsized companies lack dedicated AI teams. The platform and the expertise should not require one.',
   pain_3_title: 'The bill climbs and the invoice explains nothing',
   pain_3_desc: 'No routing, no measurement. Every task hits the priciest default model and nobody can prove any of it worked.',
   pain_4_title: 'Engineering adopted. Everyone else did not.',
@@ -53,14 +53,14 @@ module.exports = {
   pillar_1_title: 'AI Fluency',
   pillar_1_desc: 'Prompts, skills and workflows from plain intent. Reusable by the whole team. Capability by doing, not by course.',
   pillar_2_label: '02',
-  pillar_2_title: 'AI Ops',
-  pillar_2_desc: 'One dashboard across all AI use. Cost and token-burn tracking by team and service. Best-value model for each job via semantic routing.',
+  pillar_2_title: 'AI FinOps',
+  pillar_2_desc: 'Cost and token burn tracked by team and service. Semantic routing to the best-value model for every job. One dashboard across all AI spend.',
   pillar_3_label: '03',
   pillar_3_title: 'AI Quality',
   pillar_3_desc: 'Anti-slop and anti-hallucination scoring on every artifact. Evals on everyday work — 16 dimensions, every output.',
   pillar_4_label: '04',
   pillar_4_title: 'AI Governance',
-  pillar_4_desc: 'ROI per artifact vs the human baseline. Authorized skills, models and spend controls. Audit-ready from day one.',
+  pillar_4_desc: 'Model portability, never lock-in — frontier, sovereign, or open source. Authorized skills, models and spend controls. ROI per artifact vs the human baseline, audit-ready from day one.',
 
   // Capabilities (kept for translation compatibility)
   capabilities_caption: 'Four capabilities',
@@ -72,13 +72,13 @@ module.exports = {
   capability_quality: 'AI Quality',
   capability_quality_desc: 'Anti-slop and anti-hallucination scoring. Every point traces back to a phrase you can see — never a black box.',
   capability_quality_product: 'Powered by Zero Slop',
-  capability_ops: 'AI Ops',
-  capability_ops_desc: 'One dashboard across all AI use. Cost tracking by team. Best-value model for each job via semantic routing.',
+  capability_ops: 'AI FinOps',
+  capability_ops_desc: 'Cost tracking by team and service. Best-value model for each job via semantic routing. One dashboard across all AI spend.',
   capability_ops_product: 'Shipping Q1 2027',
   capability_governance: 'AI Governance',
-  capability_governance_desc: 'ROI per artifact vs the human baseline. Authorized skills, models and spend controls. Audit-ready compliance.',
+  capability_governance_desc: 'Model portability, never lock-in. Authorized skills, models and spend controls. ROI per artifact vs the human baseline. Audit-ready compliance.',
   capability_governance_status: 'Shipping Q2 2027',
-  capability_visibility: 'AI Ops',
+  capability_visibility: 'AI FinOps',
   capability_visibility_desc: 'End-to-end visibility into every AI investment, outcome and cost. One dashboard, no black boxes.',
   capability_visibility_status: 'Shipping Q1 2027',
 
@@ -118,7 +118,7 @@ module.exports = {
   product_memory_label: 'Context Layer · Live',
 
   product_coming_soon: 'On the roadmap',
-  product_coming_soon_tagline: 'AI Ops & AI Governance',
+  product_coming_soon_tagline: 'AI FinOps & AI Governance',
   product_coming_soon_desc: 'Ops dashboard, cost routing and governance rails ship in the next 6–12 months.',
 
   // Surfaces
@@ -194,8 +194,8 @@ module.exports = {
   // Value props (kept for translation compat)
   value_caption: 'Why Contextfull',
   value_title: 'The same models. Very different results.',
-  value_1_title: 'No Chief AI Officer required',
-  value_1_desc: 'A 400-person company has a COO and an IT lead. It will never have a Chief AI Officer. The platform fills that gap.',
+  value_1_title: 'No AI team required',
+  value_1_desc: 'The platform fills the gap between buying AI tools and getting real value from them — without a dedicated AI department.',
   value_2_title: 'Runs on what you already pay for',
   value_2_desc: 'No migration, no new surface to adopt. Web, MCP and Chrome sit on top of the AI subscriptions already in place.',
   value_3_title: 'One contract, one dashboard',
@@ -259,7 +259,7 @@ module.exports = {
   about_caption: 'About Contextfull',
   about_title: 'Our story.',
   about_coming_soon: 'Founder page coming soon.',
-  about_subtitle: 'Building the AI context layer for companies that will never hire a Chief AI Officer.',
+  about_subtitle: 'The AI stack for your entire company — fluency, quality, governance, and ROI in one platform.',
 
   // Footer
   footer_desc: 'AI governance, operations and fluency for the midsized enterprise. One platform, no AI team required.',
