@@ -1,0 +1,77 @@
+<nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/<%= locale === 'en' ? '' : locale %>" class="nav-logo" aria-label="Contextfull home">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.5"/>
+        <rect x="9" y="9" width="22" height="22" rx="3" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+        <rect x="15" y="15" width="10" height="10" rx="2" fill="#c2410c"/>
+      </svg>
+      <span>contextfull</span>
+    </a>
+
+    <div class="nav-links">
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+          <%= t.nav_products %>
+          <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="https://prompeteer.ai" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
+            <strong><%= t.product_prompeteer_name %></strong>
+            <span><%= t.product_prompeteer_tagline %></span>
+          </a>
+          <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
+            <strong><%= t.product_memory_name %></strong>
+            <span><%= t.product_memory_tagline %></span>
+          </a>
+          <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop" class="nav-dropdown-item" role="menuitem">
+            <strong><%= t.product_zeroslop_name %></strong>
+            <span><%= t.product_zeroslop_tagline %></span>
+          </a>
+          <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact" class="nav-dropdown-item" role="menuitem">
+            <strong><%= t.product_meridian_name %></strong>
+            <span><%= t.product_meridian_tagline %></span>
+          </a>
+          <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
+            <strong><%= t.product_signal_name %></strong>
+            <span><%= t.product_signal_tagline %></span>
+          </a>
+        </div>
+      </div>
+
+      <a href="/<%= locale === 'en' ? '' : locale + '/' %>about"><%= t.nav_about %></a>
+      <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.nav_contact %></a>
+
+      <div class="lang-selector">
+        <select onchange="switchLanguage(this.value)" aria-label="<%= t.select_language %>">
+          <% languages.forEach(function(l) { %>
+            <option value="<%= l.code %>" <%= l.code === locale ? 'selected' : '' %>><%= l.nativeName %></option>
+          <% }); %>
+        </select>
+      </div>
+    </div>
+
+    <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact" class="nav-cta"><%= t.nav_schedule %></a>
+
+    <button class="nav-mobile-toggle" id="mobileToggle" aria-label="<%= t.open_menu %>" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <a href="https://prompeteer.ai" target="_blank" rel="noopener"><%= t.product_prompeteer_name %></a>
+  <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener"><%= t.product_memory_name %></a>
+  <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop"><%= t.product_zeroslop_name %></a>
+  <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.product_meridian_name %></a>
+  <a href="/<%= locale === 'en' ? '' : locale + '/' %>about"><%= t.nav_about %></a>
+  <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.nav_contact %></a>
+  <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact" class="mobile-cta"><%= t.nav_schedule %></a>
+  <div class="lang-selector-mobile">
+    <select onchange="switchLanguage(this.value)" aria-label="<%= t.select_language %>">
+      <% languages.forEach(function(l) { %>
+        <option value="<%= l.code %>" <%= l.code === locale ? 'selected' : '' %>><%= l.nativeName %></option>
+      <% }); %>
+    </select>
+  </div>
+</div>

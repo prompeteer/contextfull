@@ -1,0 +1,54 @@
+<div class="container">
+  <div class="contact-grid">
+    <div class="fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.contact_caption %></p>
+      <h1 class="t-h1" style="margin-bottom:1rem;"><%= t.contact_title %></h1>
+      <p class="t-body-lg" style="margin-bottom:2.5rem;"><%= t.contact_subtitle %></p>
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg></div>
+          <div><p style="font-weight:500;font-size:0.875rem;margin-bottom:2px;"><%= t.contact_info_email_label %></p><p style="font-size:0.875rem;color:var(--iron);"><%= t.contact_info_email %></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><p style="font-weight:500;font-size:0.875rem;margin-bottom:2px;"><%= t.contact_info_response_label %></p><p style="font-size:0.875rem;color:var(--iron);"><%= t.contact_info_response %></p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div>
+          <div><p style="font-weight:500;font-size:0.875rem;margin-bottom:2px;"><%= t.contact_info_global_label %></p><p style="font-size:0.875rem;color:var(--iron);"><%= t.contact_info_global %></p></div>
+        </div>
+      </div>
+    </div>
+    <div class="fade-in fade-in-delay-1">
+      <form id="contactForm" onsubmit="return submitContact(event)">
+        <div class="form-group"><label class="form-label" for="name"><%= t.contact_form_name %></label><input class="form-input" type="text" id="name" name="name" required minlength="2" autocomplete="name"><p class="form-error" id="nameError"><%= t.validation_required %></p></div>
+        <div class="form-group"><label class="form-label" for="email"><%= t.contact_form_email %></label><input class="form-input" type="email" id="email" name="email" required autocomplete="email"><p class="form-error" id="emailError"><%= t.validation_email %></p></div>
+        <div class="form-group"><label class="form-label" for="company"><%= t.contact_form_company %></label><input class="form-input" type="text" id="company" name="company" autocomplete="organization"></div>
+        <div class="form-group"><label class="form-label" for="companySize"><%= t.contact_form_size %></label>
+          <select class="form-input" id="companySize" name="companySize">
+            <option value="">—</option>
+            <option value="1-10"><%= t.contact_form_size_1 %></option>
+            <option value="11-50"><%= t.contact_form_size_2 %></option>
+            <option value="51-200"><%= t.contact_form_size_3 %></option>
+            <option value="201-1000"><%= t.contact_form_size_4 %></option>
+            <option value="1000+"><%= t.contact_form_size_5 %></option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label" for="interest"><%= t.contact_form_interest %></label>
+          <select class="form-input" id="interest" name="interest">
+            <option value="">—</option>
+            <option value="prompeteer"><%= t.contact_form_interest_1 %></option>
+            <option value="zeroslop"><%= t.contact_form_interest_2 %></option>
+            <option value="meridian"><%= t.contact_form_interest_3 %></option>
+            <option value="signal"><%= t.contact_form_interest_4 %></option>
+            <option value="general"><%= t.contact_form_interest_5 %></option>
+          </select>
+        </div>
+        <div class="form-group"><label class="form-label" for="message"><%= t.contact_form_message %></label><textarea class="form-input" id="message" name="message" rows="4"></textarea></div>
+        <button type="submit" class="btn btn-primary" id="contactSubmit" data-submitting="<%= t.contact_form_submitting %>" style="width:100%;"><%= t.contact_form_submit %></button>
+        <div class="form-success" id="contactSuccess"><%= t.contact_form_success %></div>
+      </form>
+    </div>
+  </div>
+</div>

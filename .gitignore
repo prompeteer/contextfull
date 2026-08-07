@@ -1,5 +1,3 @@
-# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
-
 # compiled output
 dist
 tmp
@@ -9,7 +7,11 @@ out-tsc
 .expo-shared
 
 # dependencies
-node_modules
+node_modules/
+
+# env
+.env
+!.env.example
 
 # IDEs and editors
 /.idea
@@ -36,6 +38,8 @@ npm-debug.log
 yarn-error.log
 testem.log
 /typings
+*.db
+*.sqlite
 
 # System Files
 .DS_Store

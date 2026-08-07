@@ -1,0 +1,179 @@
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-anim" aria-hidden="true">
+    <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect class="hero-line hero-line-1" x="25" y="25" width="450" height="450" rx="8"/>
+      <rect class="hero-line hero-line-2" x="100" y="100" width="300" height="300" rx="6"/>
+      <rect class="hero-line hero-line-3" x="175" y="175" width="150" height="150" rx="4"/>
+      <rect class="hero-line hero-line-4" x="215" y="215" width="70" height="70" rx="3"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="t-display hero-title fade-in"><%= t.hero_title %></h1>
+      <p class="t-body-lg hero-subtitle fade-in fade-in-delay-2"><%= t.hero_subtitle %></p>
+      <div class="btn-group fade-in fade-in-delay-3">
+        <a href="/<%= lp %>contact" class="btn btn-primary"><%= t.hero_cta_primary %></a>
+        <a href="/<%= lp %>contact" class="btn btn-secondary"><%= t.hero_cta_secondary %></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROBLEM ═══ -->
+<section class="section" id="problem">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.problem_caption %></p>
+      <h2 class="t-h1"><%= t.problem_title %></h2>
+      <p class="t-body-lg"><%= t.problem_subtitle %></p>
+    </div>
+    <div class="stat-grid fade-in">
+      <div class="stat-item"><div class="stat-number"><%= t.problem_stat_1 %></div><div class="stat-label"><%= t.problem_stat_1_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.problem_stat_2 %></div><div class="stat-label"><%= t.problem_stat_2_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.problem_stat_3 %></div><div class="stat-label"><%= t.problem_stat_3_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.problem_stat_4 %></div><div class="stat-label"><%= t.problem_stat_4_label %></div></div>
+    </div>
+    <p class="t-caption fade-in" style="text-align:center;margin-top:1.5rem;color:var(--slate);font-size:0.625rem;letter-spacing:0.04em;"><%= t.problem_sources %></p>
+    <div class="adoption-chart fade-in" style="margin:3rem auto;">
+      <p class="t-caption" style="margin-bottom:1.25rem;">The adoption gap</p>
+      <div class="bar-row">
+        <span class="bar-label">Engineering teams</span>
+        <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+        <span class="bar-pct">90%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">White-collar average</span>
+        <div class="bar-track"><div class="bar-fill" data-width="27"></div></div>
+        <span class="bar-pct">27%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Individual contributors</span>
+        <div class="bar-track"><div class="bar-fill" data-width="16"></div></div>
+        <span class="bar-pct">16%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">Daily active use (US)</span>
+        <div class="bar-track"><div class="bar-fill" data-width="8"></div></div>
+        <span class="bar-pct">8%</span>
+      </div>
+      <p style="margin-top:0.75rem;font-size:0.5625rem;color:var(--slate);letter-spacing:0.04em;">Stanford HAI · Gallup 2025</p>
+    </div>
+    <div class="grid grid-2 fade-in" style="margin-top:3rem;">
+      <div class="card"><div class="card-label"><%= t.pain_1_title %></div><p class="t-body"><%= t.pain_1_desc %></p></div>
+      <div class="card"><div class="card-label"><%= t.pain_2_title %></div><p class="t-body"><%= t.pain_2_desc %></p></div>
+      <div class="card"><div class="card-label"><%= t.pain_3_title %></div><p class="t-body"><%= t.pain_3_desc %></p></div>
+      <div class="card"><div class="card-label"><%= t.pain_4_title %></div><p class="t-body"><%= t.pain_4_desc %></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PLATFORM ═══ -->
+<section class="section" id="platform">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.approach_caption %></p>
+      <h2 class="t-h1"><%= t.approach_title %></h2>
+      <p class="t-body-lg"><%= t.approach_subtitle %></p>
+    </div>
+    <div class="grid grid-2">
+      <div class="pillar fade-in"><div class="pillar-number"><%= t.pillar_1_label %></div><h3 class="pillar-title"><%= t.pillar_1_title %></h3><p class="pillar-desc"><%= t.pillar_1_desc %></p></div>
+      <div class="pillar fade-in fade-in-delay-1"><div class="pillar-number"><%= t.pillar_2_label %></div><h3 class="pillar-title"><%= t.pillar_2_title %></h3><p class="pillar-desc"><%= t.pillar_2_desc %></p></div>
+      <div class="pillar fade-in fade-in-delay-2"><div class="pillar-number"><%= t.pillar_3_label %></div><h3 class="pillar-title"><%= t.pillar_3_title %></h3><p class="pillar-desc"><%= t.pillar_3_desc %></p></div>
+      <div class="pillar fade-in fade-in-delay-3"><div class="pillar-number"><%= t.pillar_4_label %></div><h3 class="pillar-title"><%= t.pillar_4_title %></h3><p class="pillar-desc"><%= t.pillar_4_desc %></p></div>
+    </div>
+    <div class="platform-core fade-in">
+      <div class="core-line"></div>
+      <div class="core-badge">
+        <span class="core-label">Shared layer</span>
+        <span class="core-title">Context & Memory</span>
+        <span class="core-desc">Individual + team context composing into every generation</span>
+      </div>
+      <div class="core-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.products_caption %></p>
+      <h2 class="t-h1"><%= t.products_title %></h2>
+    </div>
+    <div class="grid grid-2" style="margin-bottom:1.5rem;">
+      <div class="product-card product-card-featured fade-in">
+        <div class="card-label"><%= t.product_prompeteer_label %></div>
+        <h3 class="product-name"><%= t.product_prompeteer_name %></h3>
+        <p class="product-tagline"><%= t.product_prompeteer_tagline %></p>
+        <p class="product-desc"><%= t.product_prompeteer_desc %></p>
+        <a href="https://prompeteer.ai" target="_blank" rel="noopener" class="product-link"><%= t.product_prompeteer_link %> <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="product-card product-card-featured fade-in fade-in-delay-1">
+        <div class="card-label"><%= t.product_memory_label %></div>
+        <h3 class="product-name"><%= t.product_memory_name %></h3>
+        <p class="product-tagline"><%= t.product_memory_tagline %></p>
+        <p class="product-desc"><%= t.product_memory_desc %></p>
+        <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener" class="product-link"><%= t.product_memory_link %> <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="grid grid-3">
+      <div class="product-card fade-in">
+        <div class="card-label"><%= t.product_zeroslop_label %></div>
+        <h3 class="product-name"><%= t.product_zeroslop_name %></h3>
+        <p class="product-tagline"><%= t.product_zeroslop_tagline %></p>
+        <p class="product-desc"><%= t.product_zeroslop_desc %></p>
+        <a href="/<%= lp %>zero-slop" class="product-link"><%= t.product_zeroslop_link %> <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="product-card fade-in fade-in-delay-1">
+        <div class="card-label"><%= t.product_meridian_label %></div>
+        <h3 class="product-name"><%= t.product_meridian_name %></h3>
+        <p class="product-tagline"><%= t.product_meridian_tagline %></p>
+        <p class="product-desc"><%= t.product_meridian_desc %></p>
+        <a href="/<%= lp %>contact" class="product-link"><%= t.product_meridian_link %> <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="product-card fade-in fade-in-delay-2" id="signal">
+        <div class="card-label"><%= t.product_signal_label %></div>
+        <h3 class="product-name"><%= t.product_signal_name %></h3>
+        <p class="product-tagline"><%= t.product_signal_tagline %></p>
+        <p class="product-desc"><%= t.product_signal_desc %></p>
+        <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener" class="product-link"><%= t.product_signal_link %> <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="surfaces-bar fade-in" style="margin-top:3rem;">
+      <p class="t-caption" style="margin-bottom:0.75rem;"><%= t.surfaces_caption %></p>
+      <div class="surfaces-list">
+        <span class="surface-tag surface-live"><%= t.surfaces_web %></span>
+        <span class="surface-tag surface-live"><%= t.surfaces_mcp %></span>
+        <span class="surface-tag surface-live"><%= t.surfaces_chrome %></span>
+        <span class="surface-tag surface-soon"><%= t.surfaces_mobile %> · <%= t.surfaces_mobile_status %></span>
+        <span class="surface-tag surface-soon"><%= t.surfaces_slack %> · <%= t.surfaces_slack_status %></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="section cta-section-light" id="cta-signal">
+  <div class="container" style="text-align:center;">
+    <div class="section-rule" style="margin:0 auto 2rem;"></div>
+    <h2 class="t-display fade-in"><%= t.cta_title %></h2>
+    <p class="t-body-lg fade-in fade-in-delay-1" style="max-width:560px;margin:0 auto 2.5rem;"><%= t.cta_subtitle %></p>
+    <div class="btn-group fade-in fade-in-delay-2" style="justify-content:center;margin-bottom:3rem;">
+      <a href="/<%= lp %>contact" class="btn btn-primary"><%= t.hero_cta_primary %></a>
+      <a href="/<%= lp %>contact" class="btn btn-secondary"><%= t.hero_cta_secondary %></a>
+    </div>
+    <div style="width:24px;height:1px;background:var(--stone);margin:0 auto 2rem;"></div>
+    <div class="cta-newsletter fade-in fade-in-delay-3">
+      <p class="t-caption" style="text-align:center;margin-bottom:0.5rem;"><%= t.cta_signal_title %></p>
+      <p style="font-size:0.875rem;color:var(--iron);text-align:center;margin-bottom:1rem;"><%= t.cta_signal_desc %></p>
+      <form class="cta-newsletter-form cta-newsletter-light" id="signalForm" onsubmit="return submitSignal(event)">
+        <input type="email" name="email" placeholder="<%= t.cta_email_placeholder %>" required aria-label="<%= t.cta_email_placeholder %>">
+        <button type="submit"><%= t.cta_subscribe %></button>
+      </form>
+    </div>
+  </div>
+</section>

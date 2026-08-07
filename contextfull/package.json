@@ -1,0 +1,31 @@
+{
+  "name": "contextfull",
+  "version": "1.0.0",
+  "description": "Contextfull.ai — Context engineering meets domain expertise",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "ejs": "^3.1.10",
+    "drizzle-orm": "^0.33.0",
+    "@neondatabase/serverless": "^0.9.5",
+    "zod": "^3.23.8",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "express-rate-limit": "^7.4.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.24.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
