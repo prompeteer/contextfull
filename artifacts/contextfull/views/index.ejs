@@ -1,12 +1,54 @@
 <!-- ═══ HERO ═══ -->
 <section class="hero">
   <div class="hero-anim" aria-hidden="true">
-    <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect class="hero-line hero-line-1" x="25" y="25" width="450" height="450" rx="8"/>
-      <rect class="hero-line hero-line-2" x="100" y="100" width="300" height="300" rx="6"/>
-      <rect class="hero-line hero-line-3" x="175" y="175" width="150" height="150" rx="4"/>
-      <rect class="hero-line hero-line-4" x="215" y="215" width="70" height="70" rx="3"/>
-    </svg>
+    <div class="hero-anim-tilt">
+      <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="hero-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="var(--accent, #c2410c)" stop-opacity="0.10"/>
+            <stop offset="60%" stop-color="var(--accent, #c2410c)" stop-opacity="0.03"/>
+            <stop offset="100%" stop-color="var(--accent, #c2410c)" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <circle class="hero-glow" cx="250" cy="250" r="240" fill="url(#hero-glow)"/>
+
+        <!-- expanding echo pulses -->
+        <g class="hero-pulses">
+          <rect class="hero-pulse hero-pulse-1" x="215" y="215" width="70" height="70" rx="3"/>
+          <rect class="hero-pulse hero-pulse-2" x="215" y="215" width="70" height="70" rx="3"/>
+          <rect class="hero-pulse hero-pulse-3" x="215" y="215" width="70" height="70" rx="3"/>
+        </g>
+
+        <!-- context layers -->
+        <g class="hero-layers">
+          <rect class="hero-line hero-line-1" x="25" y="25" width="450" height="450" rx="8"/>
+          <rect class="hero-line hero-line-2" x="100" y="100" width="300" height="300" rx="6"/>
+          <rect class="hero-line hero-line-3" x="175" y="175" width="150" height="150" rx="4"/>
+        </g>
+
+        <!-- traveling highlights along the layers -->
+        <g class="hero-tracers">
+          <rect class="hero-tracer hero-tracer-1" x="25" y="25" width="450" height="450" rx="8"/>
+          <rect class="hero-tracer hero-tracer-2" x="100" y="100" width="300" height="300" rx="6"/>
+          <rect class="hero-tracer hero-tracer-3" x="175" y="175" width="150" height="150" rx="4"/>
+        </g>
+
+        <!-- corner ticks -->
+        <g class="hero-ticks">
+          <path class="hero-tick" d="M250 12 v14"/>
+          <path class="hero-tick" d="M250 474 v14"/>
+          <path class="hero-tick" d="M12 250 h14"/>
+          <path class="hero-tick" d="M474 250 h14"/>
+        </g>
+
+        <!-- the core -->
+        <g class="hero-core-group">
+          <rect class="hero-core-halo" x="207" y="207" width="86" height="86" rx="5"/>
+          <rect class="hero-line hero-line-4" x="215" y="215" width="70" height="70" rx="3"/>
+        </g>
+      </svg>
+    </div>
   </div>
   <div class="container">
     <div class="hero-content">

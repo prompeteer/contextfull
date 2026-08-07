@@ -298,15 +298,53 @@
     barObserver.observe(chart);
   }
 
-  // ── HERO PARALLAX ──
+  // ── HERO PARALLAX + POINTER TILT ──
   var heroAnim = document.querySelector('.hero-anim');
-  if (heroAnim) {
-    window.addEventListener('scroll', function() {
-      var y = window.scrollY;
-      if (y < 900) {
-        heroAnim.style.transform = 'translateY(calc(-50% + ' + (y * 0.12) + 'px))';
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (heroAnim && !reducedMotion.matches) {
+    var ticking = false;
+    var scrollY = 0;
+    var tiltX = 0, tiltY = 0;
+
+    var apply = function() {
+      ticking = false;
+      if (scrollY < 900) {
+        heroAnim.style.setProperty('--hero-shift-y', (scrollY * 0.12).toFixed(1) + 'px');
       }
+      heroAnim.style.setProperty('--hero-tilt-x', tiltX.toFixed(2) + 'deg');
+      heroAnim.style.setProperty('--hero-tilt-y', tiltY.toFixed(2) + 'deg');
+    };
+    var request = function() {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(apply);
+      }
+    };
+
+    window.addEventListener('scroll', function() {
+      scrollY = window.scrollY;
+      request();
     }, { passive: true });
+
+    // pointer tilt: fine pointers only (skip touch), max ±4deg
+    if (window.matchMedia('(pointer: fine)').matches) {
+      var hero = document.querySelector('.hero');
+      if (hero) {
+        hero.addEventListener('pointermove', function(e) {
+          var r = hero.getBoundingClientRect();
+          var nx = (e.clientX - r.left) / r.width - 0.5;
+          var ny = (e.clientY - r.top) / r.height - 0.5;
+          tiltX = ny * -4;
+          tiltY = nx * 4;
+          request();
+        }, { passive: true });
+        hero.addEventListener('pointerleave', function() {
+          tiltX = 0;
+          tiltY = 0;
+          request();
+        }, { passive: true });
+      }
+    }
   }
 
   // ── SMOOTH SCROLL ──
