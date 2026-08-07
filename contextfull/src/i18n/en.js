@@ -9,13 +9,11 @@ module.exports = {
   nav_about: 'About',
   nav_contact: 'Contact',
   nav_schedule: 'Get started',
-  nav_resources: 'Resources',
   nav_privacy: 'Privacy',
   nav_terms: 'Terms',
   nav_cookies: 'Cookies',
 
   // Hero
-  hero_caption: 'Contextfull',
   hero_title: 'From AI spend to AI returns.',
   hero_subtitle: 'AI fluency for every team. FinOps for your AI spend. Model portability, not lock-in — frontier, sovereign, or open source.',
   hero_cta_primary: 'See the platform',
@@ -62,30 +60,9 @@ module.exports = {
   pillar_4_title: 'AI Governance',
   pillar_4_desc: 'Model portability, never lock-in — frontier, sovereign, or open source. Authorized skills, models and spend controls. ROI per artifact vs the human baseline, audit-ready from day one.',
 
-  // Capabilities (kept for translation compatibility)
-  capabilities_caption: 'Four capabilities',
-  capabilities_title: 'Every dimension of AI, covered.',
-  capabilities_subtitle: 'Fluency, ops, quality and governance — each backed by context engineering and organizational memory.',
-  capability_fluency: 'AI Fluency',
-  capability_fluency_desc: 'Prompts, skills and workflows from plain intent — reusable by the whole team, scored across 16 quality dimensions.',
-  capability_fluency_product: 'Powered by Prompeteer',
-  capability_quality: 'AI Quality',
-  capability_quality_desc: 'Anti-slop and anti-hallucination scoring. Every point traces back to a phrase you can see — never a black box.',
-  capability_quality_product: 'Powered by Zero Slop',
-  capability_ops: 'AI FinOps',
-  capability_ops_desc: 'Cost tracking by team and service. Best-value model for each job via semantic routing. One dashboard across all AI spend.',
-  capability_ops_product: 'Shipping Q1 2027',
-  capability_governance: 'AI Governance',
-  capability_governance_desc: 'Model portability, never lock-in. Authorized skills, models and spend controls. ROI per artifact vs the human baseline. Audit-ready compliance.',
-  capability_governance_status: 'Shipping Q2 2027',
-  capability_visibility: 'AI FinOps',
-  capability_visibility_desc: 'End-to-end visibility into every AI investment, outcome and cost. One dashboard, no black boxes.',
-  capability_visibility_status: 'Shipping Q1 2027',
-
   // Products section
   products_caption: 'Products',
   products_title: 'Three products live today.',
-  products_subtitle: '',
 
   product_prompeteer_name: 'Prompeteer',
   product_prompeteer_tagline: 'Scored prompts and skills from plain intent',
@@ -101,7 +78,7 @@ module.exports = {
 
   product_meridian_name: 'Meridian',
   product_meridian_tagline: 'Embedded engineers. Proven ROI.',
-  product_meridian_desc: 'Engineers embed with your team, identify high-value workflows, transform each into a governed and scored skill, and prove ROI before a full rollout. The product does 80% of the work.',
+  product_meridian_desc: 'Engineers embed with your team, identify high-value workflows, transform each into a governed and scored skill, and prove ROI before a full rollout. The product does most of the work.',
   product_meridian_link: 'Talk to us',
   product_meridian_label: 'FDE',
 
@@ -117,13 +94,8 @@ module.exports = {
   product_memory_link: 'Explore Memory',
   product_memory_label: 'Context Layer · Live',
 
-  product_coming_soon: 'On the roadmap',
-  product_coming_soon_tagline: 'AI FinOps & AI Governance',
-  product_coming_soon_desc: 'Ops dashboard, cost routing and governance rails ship in the next 6–12 months.',
-
   // Surfaces
   surfaces_caption: 'Available everywhere you work',
-  surfaces_title: 'One platform, every surface.',
   surfaces_web: 'Web app',
   surfaces_mcp: 'MCP server',
   surfaces_chrome: 'Chrome extension',
@@ -145,7 +117,7 @@ module.exports = {
 
   zs_why_caption: 'Why it matters now',
   zs_why_title: 'Sounding like AI now costs you reach.',
-  zs_why_desc: 'LinkedIn, Snapchat, YouTube and Substack all started acting on slop in mid-2026. A flagged post stops reaching anyone outside your own network. When up to 40% of social writing is machine-made, the systems ranking it bury anything that reads the same way.',
+  zs_why_desc: 'LinkedIn, Snapchat, YouTube and Substack all started acting on slop in mid-2026. A flagged post stops reaching anyone outside your own network. With so much social writing now machine-made, the systems ranking it bury anything that reads the same way.',
 
   zs_who_caption: 'Who it is for',
   zs_who_title: 'Anyone who writes under their own name.',
@@ -176,7 +148,7 @@ module.exports = {
 
   zs_results_caption: 'Results',
   zs_results_title: 'Head to head, it wins.',
-  zs_results_desc: '50 AI-heavy drafts, six kinds of writing, judged blind. Across 100 picks, judges chose Zero Slop 55 times to the next best at 40.',
+  zs_results_desc: '50 AI-heavy drafts, six kinds of writing, judged blind. Judges chose Zero Slop 55 times to the next best tool at 40.',
   zs_results_stat_1: '55/100',
   zs_results_stat_1_label: 'blind judge picks',
   zs_results_stat_2: '~1,100',
@@ -191,32 +163,9 @@ module.exports = {
   zs_cta_title: 'Stop sounding like a machine.',
   zs_cta_subtitle: 'One line to install. One phrase to run. Your writing stays on your machine.',
 
-  // Value props (kept for translation compat)
-  value_caption: 'Why Contextfull',
-  value_title: 'The same models. Very different results.',
-  value_1_title: 'No AI team required',
-  value_1_desc: 'The platform fills the gap between buying AI tools and getting real value from them — without a dedicated AI department.',
-  value_2_title: 'Runs on what you already pay for',
-  value_2_desc: 'No migration, no new surface to adopt. Web, MCP and Chrome sit on top of the AI subscriptions already in place.',
-  value_3_title: 'One contract, one dashboard',
-  value_3_desc: 'Four point solutions means four procurements, four integrations and four renewals. One platform means one.',
-  value_4_title: 'Context is the moat',
-  value_4_desc: 'Context accumulated over months cannot be cold-started. A competitor arrives at an empty page. We arrive already knowing the account.',
-
-  // Audience (kept for translation compat)
-  audience_caption: 'The buyer',
-  audience_title: '113,000 US firms. Nobody built for them.',
-  audience_1_title: 'SMBs under 250 people',
-  audience_1_desc: 'Paying for AI, using a sliver of it. Nobody owns AI, and no budget to hire someone who does.',
-  audience_2_title: 'PE portfolio companies',
-  audience_2_desc: 'The mandate came from the fund. The capability did not. One deployment, many companies, nothing shared.',
-  audience_3_title: 'Mid-market at 250–9,999',
-  audience_3_desc: 'Pilots that never reach production. Engineering adopted, the other 90% did not.',
-
   // CTA section
   cta_title: 'Same models. Very different results.',
   cta_subtitle: 'The difference was never the AI model. It was always the system around it.',
-  cta_or: 'or',
   cta_signal_title: 'Get the Signal',
   cta_signal_desc: 'Weekly AI intelligence, delivered free.',
   cta_email_placeholder: 'Enter your email',
@@ -245,8 +194,6 @@ module.exports = {
   contact_form_submit: 'Send message',
   contact_form_submitting: 'Sending...',
   contact_form_success: 'Message sent. We will be in touch within one business day.',
-  contact_form_error: 'Something went wrong. Please try again.',
-  contact_form_consultation: 'Or get started directly',
 
   contact_info_email_label: 'Email',
   contact_info_email: 'hello@contextfull.ai',
@@ -282,25 +229,19 @@ module.exports = {
 
   // Legal pages
   privacy_title: 'Privacy policy',
-  privacy_date: 'Last updated: August 2024',
+  privacy_date: 'Last updated: August 2026',
   terms_title: 'Terms of service',
-  terms_date: 'Last updated: August 2024',
+  terms_date: 'Last updated: August 2026',
   cookies_title: 'Cookie policy',
-  cookies_date: 'Last updated: August 2024',
+  cookies_date: 'Last updated: August 2026',
 
   // Accessibility
   skip_to_content: 'Skip to content',
   open_menu: 'Open menu',
-  close_menu: 'Close menu',
   select_language: 'Select language',
 
   // Form validation
   validation_required: 'This field is required',
   validation_email: 'Please enter a valid email address',
-  validation_min: 'Minimum 2 characters required',
 
-  // Legacy keys (kept for translation file compat)
-  stat_countries: 'Countries served',
-  stat_roi: 'Average ROI improvement',
-  stat_success: 'Project success rate',
 };
