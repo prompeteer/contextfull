@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Contextfull.ai"
+description = "A launch-ready marketing landing page for Contextfull.ai, an AI context platform. Presents the product story and captures early-access waitlist signups with a working email form."
+version = "1.0.0"
+id = "artifacts/contextfull"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24301
+
+[services.development]
+run = "pnpm --filter @workspace/contextfull run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/contextfull", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/contextfull/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24301"
+BASE_PATH = "/"
