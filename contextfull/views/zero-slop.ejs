@@ -1,0 +1,311 @@
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="t-caption hero-caption fade-in"><%= t.zs_hero_caption %></p>
+        <h1 class="t-display hero-title fade-in fade-in-delay-1"><%= t.zs_hero_title %></h1>
+        <p class="t-body-lg hero-subtitle fade-in fade-in-delay-2"><%= t.zs_hero_subtitle %></p>
+        <div class="fade-in fade-in-delay-3">
+          <p class="t-caption" style="margin-bottom:0.5rem;"><%= t.zs_install_label %></p>
+          <div class="zs-install-block">
+            <code><%= t.zs_install_command %></code>
+          </div>
+          <p class="t-body" style="margin-top:0.75rem;color:var(--iron);font-size:0.875rem;"><%= t.zs_install_note %></p>
+        </div>
+        <div class="btn-group fade-in fade-in-delay-4" style="margin-top:1.5rem;">
+          <a href="https://github.com/manavmishra/ZeroSlop" target="_blank" rel="noopener" class="btn btn-primary"><%= t.zs_github_link %> <svg viewBox="0 0 16 16" fill="none" style="width:14px;height:14px;margin-left:6px;vertical-align:middle;"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="/<%= lp %>contact" class="btn btn-secondary"><%= t.hero_cta_secondary %></a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in fade-in-delay-2">
+        <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:100%;max-width:400px;">
+          <rect x="40" y="40" width="320" height="320" rx="8" stroke="#d6d3d1" stroke-width="1"/>
+          <text x="200" y="140" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="72" font-weight="700" fill="#1c1917">0</text>
+          <text x="200" y="180" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" fill="#78716c" letter-spacing="0.12em">SLOP SCORE</text>
+          <line x1="100" y1="210" x2="300" y2="210" stroke="#d6d3d1" stroke-width="1"/>
+          <text x="200" y="245" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#a8a29e">YOUR WORDS</text>
+          <text x="200" y="265" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#a8a29e">YOUR FACTS</text>
+          <text x="200" y="285" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#a8a29e">YOUR VOICE</text>
+          <rect x="120" y="310" width="160" height="32" rx="4" fill="#1c1917"/>
+          <text x="200" y="331" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="500" fill="#fafaf9">DE-SLOPPED</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY NOW ═══ -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-header fade-in" style="max-width:720px;">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_why_caption %></p>
+      <h2 class="t-h1"><%= t.zs_why_title %></h2>
+      <p class="t-body-lg"><%= t.zs_why_desc %></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHO ═══ -->
+<section class="section" id="who">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_who_caption %></p>
+      <h2 class="t-h1"><%= t.zs_who_title %></h2>
+    </div>
+    <div style="max-width:640px;">
+      <div class="audience-item fade-in"><div class="audience-marker"></div><div><p class="audience-desc"><%= t.zs_who_1 %></p></div></div>
+      <div class="audience-item fade-in fade-in-delay-1"><div class="audience-marker"></div><div><p class="audience-desc"><%= t.zs_who_2 %></p></div></div>
+      <div class="audience-item fade-in fade-in-delay-2"><div class="audience-marker"></div><div><p class="audience-desc"><%= t.zs_who_3 %></p></div></div>
+      <div class="audience-item fade-in fade-in-delay-3"><div class="audience-marker"></div><div><p class="audience-desc"><%= t.zs_who_4 %></p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_how_caption %></p>
+      <h2 class="t-h1"><%= t.zs_how_title %></h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="pillar fade-in">
+        <div class="pillar-number">01</div>
+        <h3 class="pillar-title"><%= t.zs_how_1_title %></h3>
+        <p class="pillar-desc"><%= t.zs_how_1_desc %></p>
+      </div>
+      <div class="pillar fade-in fade-in-delay-1">
+        <div class="pillar-number">02</div>
+        <h3 class="pillar-title"><%= t.zs_how_2_title %></h3>
+        <p class="pillar-desc"><%= t.zs_how_2_desc %></p>
+      </div>
+      <div class="pillar fade-in fade-in-delay-2">
+        <div class="pillar-number">03</div>
+        <h3 class="pillar-title"><%= t.zs_how_3_title %></h3>
+        <p class="pillar-desc"><%= t.zs_how_3_desc %></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ARCHITECTURE ═══ -->
+<section class="section" id="architecture">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption">Architecture</p>
+      <h2 class="t-h1">The full pipeline.</h2>
+      <p class="t-body-lg">Every stage is traceable. Every score points back to a phrase you can see.</p>
+    </div>
+    <div class="zs-pipeline" aria-label="Zero Slop pipeline architecture">
+      <div class="zs-pipeline-inner">
+
+        <!-- MEASURE -->
+        <div class="zs-phase" data-phase="0">
+          <div class="zs-phase-label"><span class="phase-measure">MEASURE</span> &middot; every channel &middot; 3 of 4 blind to wording</div>
+          <div class="zs-nodes">
+            <div class="zs-node" data-delay="0">
+              <span class="zs-node-badge badge-wording">wording</span>
+              <div class="zs-node-title">Pattern meter</div>
+              <div class="zs-node-desc">74 tells &middot; 55 lexicon &middot; 13 riders</div>
+            </div>
+            <div class="zs-node" data-delay="100">
+              <span class="zs-node-badge badge-blind">blind</span>
+              <div class="zs-node-title">Rhythm</div>
+              <div class="zs-node-desc">burstiness &middot; uniformity &middot; shape</div>
+            </div>
+            <div class="zs-node" data-delay="200">
+              <span class="zs-node-badge badge-blind">blind</span>
+              <div class="zs-node-title">Followability + format</div>
+              <div class="zs-node-desc">density &middot; dashes &middot; register</div>
+            </div>
+            <div class="zs-node" data-delay="300">
+              <div class="zs-node-title">Predictability</div>
+              <div class="zs-node-desc">the model channel &middot; uses the host model</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zs-arrow" data-phase="0"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <!-- FUSE + DIAGNOSE -->
+        <div class="zs-phase" data-phase="1">
+          <div class="zs-nodes" style="justify-content:center;">
+            <div class="zs-node zs-node-center zs-node-result" data-delay="0">
+              <div class="zs-node-title">Evidence fusion</div>
+              <div class="zs-node-desc">0&ndash;100, every point traceable</div>
+            </div>
+          </div>
+          <div class="zs-arrow" data-phase="1"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="zs-nodes" style="justify-content:center;">
+            <div class="zs-node zs-node-center" data-delay="200">
+              <div class="zs-node-title">Diagnose</div>
+              <div class="zs-node-desc">hollow spans &middot; facts &middot; voice</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zs-arrow" data-phase="1"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <!-- REWRITE -->
+        <div class="zs-phase" data-phase="2">
+          <div class="zs-nodes" style="justify-content:center;">
+            <div class="zs-node zs-node-center" data-delay="0" style="border-width:2px;border-color:var(--steel);">
+              <div class="zs-node-title">Two-pass rewrite &times;N</div>
+              <div class="zs-node-desc">strip, build, then rerank</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zs-arrow" data-phase="2"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <!-- VERIFY -->
+        <div class="zs-phase" data-phase="3">
+          <div class="zs-phase-label"><span class="phase-verify">VERIFY</span> &middot; all three must pass</div>
+          <div class="zs-nodes">
+            <div class="zs-node zs-node-verify" data-delay="0">
+              <div class="zs-node-title">Numeric gate</div>
+              <div class="zs-node-desc">likelihood, burstiness</div>
+            </div>
+            <div class="zs-node zs-node-verify" data-delay="100">
+              <div class="zs-node-title">Readalong</div>
+              <div class="zs-node-desc">reads aloud, flags stumbles</div>
+            </div>
+            <div class="zs-node zs-node-verify" data-delay="200">
+              <div class="zs-node-title">Fidelity</div>
+              <div class="zs-node-desc">no fact added or lost</div>
+            </div>
+          </div>
+          <div class="zs-flow-connector" data-phase="3">fail &rarr; retry &le; 3&times; &nbsp;&nbsp;|&nbsp;&nbsp; pass &rarr; text &middot; scorecard &middot; heatmap</div>
+        </div>
+
+        <div class="zs-arrow" data-phase="3"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <!-- REFLECT -->
+        <div class="zs-phase" data-phase="4">
+          <div class="zs-phase-label"><span class="phase-reflect">REFLECT</span> &middot; what you changed teaches the meter</div>
+          <div class="zs-nodes">
+            <div class="zs-node zs-node-reflect" data-delay="200">
+              <div class="zs-node-title">Your edit</div>
+              <div class="zs-node-desc">cut a span &rarr; candidate tell<br>kept a flagged one &rarr; false positive</div>
+            </div>
+            <div class="zs-node zs-node-reflect" data-delay="100">
+              <div class="zs-node-title">Three gates</div>
+              <div class="zs-node-desc">3 documents agree &middot; not already caught &middot; clears the human corpus</div>
+            </div>
+            <div class="zs-node zs-node-reflect" data-delay="0">
+              <div class="zs-node-title">learned.json</div>
+              <div class="zs-node-desc">patterns up, weights down, stale tells decay out</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="zs-arrow" data-phase="4"><svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+        <!-- TUNE -->
+        <div class="zs-phase" data-phase="5">
+          <div class="zs-phase-label"><span class="phase-tune">TUNE</span> &middot; SkillOpt rewrites the instructions to score higher</div>
+          <div class="zs-nodes">
+            <div class="zs-node zs-node-tune" data-delay="0">
+              <div class="zs-node-title">SKILL.md</div>
+              <div class="zs-node-desc">the rewrite instructions</div>
+            </div>
+            <div class="zs-node zs-node-tune" data-delay="100">
+              <div class="zs-node-title">Run + reward</div>
+              <div class="zs-node-desc">run drafts &middot; reward.py: fidelity + de-slop</div>
+            </div>
+            <div class="zs-node zs-node-tune" data-delay="200">
+              <div class="zs-node-title">best_skill.md</div>
+              <div class="zs-node-desc">kept only if the val score rises</div>
+            </div>
+          </div>
+          <div class="zs-flow-connector" data-phase="5">commit the winner &middot; gated on a held-out split</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ RESULTS ═══ -->
+<section class="section" id="results">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_results_caption %></p>
+      <h2 class="t-h1"><%= t.zs_results_title %></h2>
+      <p class="t-body-lg"><%= t.zs_results_desc %></p>
+    </div>
+    <div class="stat-grid fade-in">
+      <div class="stat-item"><div class="stat-number"><%= t.zs_results_stat_1 %></div><div class="stat-label"><%= t.zs_results_stat_1_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.zs_results_stat_2 %></div><div class="stat-label"><%= t.zs_results_stat_2_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.zs_results_stat_3 %></div><div class="stat-label"><%= t.zs_results_stat_3_label %></div></div>
+      <div class="stat-item"><div class="stat-number"><%= t.zs_results_stat_4 %></div><div class="stat-label"><%= t.zs_results_stat_4_label %></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DIFFERENTIATORS ═══ -->
+<section class="section" id="different">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_diff_caption %></p>
+      <h2 class="t-h1"><%= t.zs_diff_title %></h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="card fade-in" style="border-left:3px solid var(--carbon);">
+        <div class="card-label"><%= t.zs_diff_1_title %></div>
+        <p class="t-body"><%= t.zs_diff_1_desc %></p>
+      </div>
+      <div class="card fade-in fade-in-delay-1" style="border-left:3px solid var(--carbon);">
+        <div class="card-label"><%= t.zs_diff_2_title %></div>
+        <p class="t-body"><%= t.zs_diff_2_desc %></p>
+      </div>
+      <div class="card fade-in fade-in-delay-2" style="border-left:3px solid var(--carbon);">
+        <div class="card-label"><%= t.zs_diff_3_title %></div>
+        <p class="t-body"><%= t.zs_diff_3_desc %></p>
+      </div>
+      <div class="card fade-in fade-in-delay-3" style="border-left:3px solid var(--carbon);">
+        <div class="card-label"><%= t.zs_diff_4_title %></div>
+        <p class="t-body"><%= t.zs_diff_4_desc %></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ OPEN SOURCE ═══ -->
+<section class="section" id="opensource">
+  <div class="container">
+    <div class="section-header fade-in" style="max-width:640px;">
+      <div class="section-rule"></div>
+      <p class="t-caption"><%= t.zs_opensource %></p>
+      <p class="t-body-lg"><%= t.zs_opensource_desc %></p>
+      <div class="btn-group" style="margin-top:1.5rem;">
+        <a href="https://github.com/manavmishra/ZeroSlop" target="_blank" rel="noopener" class="btn btn-secondary"><%= t.zs_github_link %> <svg viewBox="0 0 16 16" fill="none" style="width:14px;height:14px;margin-left:6px;vertical-align:middle;"><path d="M4 12L12 4M12 4H6M12 4v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="section cta-section-light">
+  <div class="container" style="text-align:center;">
+    <div class="section-rule" style="margin:0 auto 2rem;"></div>
+    <h2 class="t-display fade-in"><%= t.zs_cta_title %></h2>
+    <p class="t-body-lg fade-in fade-in-delay-1" style="max-width:560px;margin:0 auto 2rem;"><%= t.zs_cta_subtitle %></p>
+    <div class="fade-in fade-in-delay-2" style="margin-bottom:2rem;">
+      <div class="zs-install-block" style="display:inline-block;">
+        <code><%= t.zs_install_command %></code>
+      </div>
+    </div>
+    <div class="btn-group fade-in fade-in-delay-3" style="justify-content:center;">
+      <a href="https://github.com/manavmishra/ZeroSlop" target="_blank" rel="noopener" class="btn btn-primary"><%= t.zs_github_link %></a>
+      <a href="/<%= lp %>contact" class="btn btn-secondary"><%= t.hero_cta_secondary %></a>
+    </div>
+  </div>
+</section>

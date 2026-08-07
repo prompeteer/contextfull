@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="<%= locale %>" dir="<%= lang.dir %>">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title><%= typeof pageTitle !== 'undefined' && pageTitle ? pageTitle : t.meta_title %></title>
+  <meta name="description" content="<%= typeof pageDescription !== 'undefined' && pageDescription ? pageDescription : t.meta_description %>">
+  <meta name="keywords" content="<%= t.meta_keywords %>">
+  <meta name="author" content="Contextfull">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+  <link rel="canonical" href="<%= canonicalUrl %>">
+  <%- hreflangTags %>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Contextfull">
+  <meta property="og:title" content="<%= t.meta_title %>">
+  <meta property="og:description" content="<%= t.meta_description %>">
+  <meta property="og:url" content="<%= canonicalUrl %>">
+  <meta property="og:image" content="https://contextfull.ai/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="<%= locale %>">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<%= t.meta_title %>">
+  <meta name="twitter:description" content="<%= t.meta_description %>">
+  <meta name="twitter:image" content="https://contextfull.ai/images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1c1917">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="/css/styles.css" as="style">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <!-- Structured Data -->
+  <%- structuredData %>
+
+  <!-- Google Analytics (loaded after cookie consent) -->
+  <script>
+    window.GA_ID = '';
+    window.gaLoaded = false;
+    function loadGA() {
+      if (window.gaLoaded || !window.GA_ID) return;
+      window.gaLoaded = true;
+      var s = document.createElement('script');
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
+      s.async = true;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', window.GA_ID, {
+        page_path: window.location.pathname,
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure',
+      });
+    }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link"><%= t.skip_to_content %></a>
+
+  <%- include('partials/nav') %>
+
+  <main id="main">
+    <%- body %>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+    <div class="cookie-inner">
+      <p class="cookie-text">
+        <%= t.cookie_message %> <a href="/<%= locale === 'en' ? '' : locale + '/' %>cookies"><%= t.cookie_learn_more %></a>
+      </p>
+      <div class="cookie-actions">
+        <button class="cookie-btn cookie-btn-accept" onclick="acceptCookies()"><%= t.cookie_accept %></button>
+        <button class="cookie-btn cookie-btn-reject" onclick="rejectCookies()"><%= t.cookie_reject %></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script>
+    window.CF_LOCALE = '<%= locale %>';
+    window.CF_PATH = '<%= currentPath %>';
+  </script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

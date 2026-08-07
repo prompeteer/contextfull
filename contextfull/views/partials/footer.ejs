@@ -1,0 +1,49 @@
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/<%= locale === 'en' ? '' : locale %>" class="nav-logo" aria-label="Contextfull home">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="9" y="9" width="22" height="22" rx="3" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+            <rect x="15" y="15" width="10" height="10" rx="2" fill="#c2410c"/>
+          </svg>
+          <span>contextfull</span>
+        </a>
+        <p><%= t.footer_desc %></p>
+      </div>
+
+      <div class="footer-col">
+        <h4><%= t.footer_products %></h4>
+        <a href="https://prompeteer.ai" target="_blank" rel="noopener"><%= t.product_prompeteer_name %></a>
+        <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener"><%= t.product_memory_name %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop"><%= t.product_zeroslop_name %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.product_meridian_name %></a>
+        <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener"><%= t.product_signal_name %></a>
+      </div>
+
+      <div class="footer-col">
+        <h4><%= t.footer_company %></h4>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>about"><%= t.footer_about %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.footer_contact %></a>
+        <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener"><%= t.footer_newsletter %></a>
+      </div>
+
+      <div class="footer-col">
+        <h4><%= t.footer_legal %></h4>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>privacy"><%= t.footer_privacy %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>terms"><%= t.footer_terms %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>cookies"><%= t.footer_cookies %></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copyright"><%= t.footer_copyright %></span>
+      <div class="footer-legal">
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>privacy"><%= t.nav_privacy %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>terms"><%= t.nav_terms %></a>
+        <a href="/<%= locale === 'en' ? '' : locale + '/' %>cookies"><%= t.nav_cookies %></a>
+      </div>
+    </div>
+  </div>
+</footer>
