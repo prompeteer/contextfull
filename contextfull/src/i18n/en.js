@@ -1,7 +1,7 @@
 module.exports = {
   // Meta
   meta_title: 'Contextfull — AI Governance, Operations and Fluency for the Midsized Enterprise',
-  meta_description: 'AI that knows your company. Fluency, ops, quality and governance in one platform — no Chief AI Officer, no AI engineering team required.',
+  meta_description: 'The AI platform for your company. Fluency, ops, quality and governance in one stack — measurable ROI from day one.',
   meta_keywords: 'AI governance, AI operations, AI fluency, AI quality, midsized enterprise, SMB AI, context engineering, AI ROI, AI platform, AI adoption',
 
   // Nav
@@ -39,7 +39,7 @@ module.exports = {
   pain_1_title: 'Paying for AI, using a sliver of it',
   pain_1_desc: 'Seats bought company-wide, adoption outside engineering at 27%. Super-users get 5× the productivity from the same platforms everyone else ignores.',
   pain_2_title: 'Nobody owns AI and no budget to hire someone who does',
-  pain_2_desc: 'A 400-person company has a COO and an IT lead. A Chief AI Officer is not on the org chart and never will be.',
+  pain_2_desc: 'Midsized companies lack dedicated AI teams. The platform and the expertise should not require one.',
   pain_3_title: 'The bill climbs and the invoice explains nothing',
   pain_3_desc: 'No routing, no measurement. Every task hits the priciest default model and nobody can prove any of it worked.',
   pain_4_title: 'Engineering adopted. Everyone else did not.',
@@ -194,8 +194,8 @@ module.exports = {
   // Value props (kept for translation compat)
   value_caption: 'Why Contextfull',
   value_title: 'The same models. Very different results.',
-  value_1_title: 'No Chief AI Officer required',
-  value_1_desc: 'A 400-person company has a COO and an IT lead. It will never have a Chief AI Officer. The platform fills that gap.',
+  value_1_title: 'No AI team required',
+  value_1_desc: 'The platform fills the gap between buying AI tools and getting real value from them — without a dedicated AI department.',
   value_2_title: 'Runs on what you already pay for',
   value_2_desc: 'No migration, no new surface to adopt. Web, MCP and Chrome sit on top of the AI subscriptions already in place.',
   value_3_title: 'One contract, one dashboard',
@@ -259,7 +259,7 @@ module.exports = {
   about_caption: 'About Contextfull',
   about_title: 'Our story.',
   about_coming_soon: 'Founder page coming soon.',
-  about_subtitle: 'Building the AI context layer for companies that will never hire a Chief AI Officer.',
+  about_subtitle: 'The AI stack for your entire company — fluency, quality, governance, and ROI in one platform.',
 
   // Footer
   footer_desc: 'AI governance, operations and fluency for the midsized enterprise. One platform, no AI team required.',
