@@ -16,26 +16,47 @@
           <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </button>
         <div class="nav-dropdown-menu" role="menu">
-          <a href="https://prompeteer.ai" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
-            <strong><%= t.product_prompeteer_name %></strong>
-            <span><%= t.product_prompeteer_tagline %></span>
-          </a>
-          <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
-            <strong><%= t.product_memory_name %></strong>
-            <span><%= t.product_memory_tagline %></span>
-          </a>
-          <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop" class="nav-dropdown-item" role="menuitem">
-            <strong><%= t.product_zeroslop_name %></strong>
-            <span><%= t.product_zeroslop_tagline %></span>
-          </a>
-          <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact" class="nav-dropdown-item" role="menuitem">
-            <strong><%= t.product_meridian_name %></strong>
-            <span><%= t.product_meridian_tagline %></span>
-          </a>
-          <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
-            <strong><%= t.product_signal_name %></strong>
-            <span><%= t.product_signal_tagline %></span>
-          </a>
+          <div class="nav-menu-group">
+            <p class="nav-menu-label" role="presentation"><%= t.nav_group_fluency %></p>
+            <a href="https://prompeteer.ai" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-item-mark">
+                <img src="/images/prompeteer-apple-touch-icon.png" alt="" width="28" height="28" loading="lazy" decoding="async">
+              </span>
+              <span class="nav-item-body">
+                <strong><%= t.product_prompeteer_name %><svg class="nav-item-ext" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 8.5l5-5M5 3.5h3.5V7" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></strong>
+                <span><%= t.product_prompeteer_tagline %></span>
+              </span>
+              <svg class="nav-item-arrow" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="nav-menu-divider" role="presentation"></div>
+          <div class="nav-menu-group">
+            <p class="nav-menu-label" role="presentation"><%= t.nav_group_quality %></p>
+            <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-item-mark nav-mark-zeroslop" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none"><rect x="3.5" y="3.5" width="21" height="21" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M9 14.5l3.5 3.5L19 11" stroke="var(--accent)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="nav-item-body">
+                <strong><%= t.product_zeroslop_name %></strong>
+                <span><%= t.product_zeroslop_tagline %></span>
+              </span>
+              <svg class="nav-item-arrow" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="nav-menu-divider" role="presentation"></div>
+          <div class="nav-menu-group">
+            <p class="nav-menu-label" role="presentation"><%= t.nav_group_newsletter %></p>
+            <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener" class="nav-dropdown-item" role="menuitem">
+              <span class="nav-item-mark nav-mark-signal" aria-hidden="true">
+                <svg viewBox="0 0 28 28" fill="none"><path d="M5 18c2.5 0 2.5-8 5-8s2.5 8 5 8 2.5-8 5-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="23" cy="10" r="2" fill="var(--accent)"/></svg>
+              </span>
+              <span class="nav-item-body">
+                <strong><%= t.product_signal_name %><svg class="nav-item-ext" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.5 8.5l5-5M5 3.5h3.5V7" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg></strong>
+                <span><%= t.product_signal_tagline %></span>
+              </span>
+              <svg class="nav-item-arrow" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -60,10 +81,12 @@
 </nav>
 
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <p class="mobile-menu-label"><%= t.nav_group_fluency %></p>
   <a href="https://prompeteer.ai" target="_blank" rel="noopener"><%= t.product_prompeteer_name %></a>
-  <a href="https://prompeteer.ai/knowledge" target="_blank" rel="noopener"><%= t.product_memory_name %></a>
+  <p class="mobile-menu-label"><%= t.nav_group_quality %></p>
   <a href="/<%= locale === 'en' ? '' : locale + '/' %>zero-slop"><%= t.product_zeroslop_name %></a>
-  <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.product_meridian_name %></a>
+  <p class="mobile-menu-label"><%= t.nav_group_newsletter %></p>
+  <a href="https://prompeteer.ai/signal" target="_blank" rel="noopener"><%= t.product_signal_name %></a>
   <a href="/<%= locale === 'en' ? '' : locale + '/' %>about"><%= t.nav_about %></a>
   <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact"><%= t.nav_contact %></a>
   <a href="/<%= locale === 'en' ? '' : locale + '/' %>contact" class="mobile-cta"><%= t.nav_schedule %></a>

@@ -298,6 +298,36 @@
     barObserver.observe(chart);
   }
 
+  // ── PLATFORM DROPDOWN (click/touch/keyboard) ──
+  document.querySelectorAll('.nav-dropdown').forEach(function(dd) {
+    var trigger = dd.querySelector('.nav-dropdown-trigger');
+    if (!trigger) return;
+    var setOpen = function(open) {
+      dd.classList.toggle('open', open);
+      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    trigger.addEventListener('click', function(e) {
+      e.preventDefault();
+      setOpen(!dd.classList.contains('open'));
+    });
+    document.addEventListener('click', function(e) {
+      if (!dd.contains(e.target)) setOpen(false);
+    });
+    dd.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        trigger.focus();
+      }
+    });
+    // keep aria in sync with hover-open on fine pointers
+    if (window.matchMedia('(pointer: fine)').matches) {
+      dd.addEventListener('mouseenter', function() { trigger.setAttribute('aria-expanded', 'true'); });
+      dd.addEventListener('mouseleave', function() {
+        trigger.setAttribute('aria-expanded', dd.classList.contains('open') ? 'true' : 'false');
+      });
+    }
+  });
+
   // ── HERO PARALLAX + POINTER TILT ──
   var heroAnim = document.querySelector('.hero-anim');
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');

@@ -6,6 +6,9 @@ module.exports = {
 
   // Nav
   nav_products: 'Platform',
+  nav_group_fluency: 'AI Fluency',
+  nav_group_quality: 'AI Quality',
+  nav_group_newsletter: 'Newsletter',
   nav_about: 'About',
   nav_contact: 'Contact',
   nav_schedule: 'Get started',
