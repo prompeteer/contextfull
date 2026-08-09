@@ -335,6 +335,11 @@ input, textarea, select { font-family: inherit; font-size: inherit; }
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.nav-item-wordmark {
+  height: 18px;
+  width: auto;
+  display: block;
+}
 .nav-item-ext {
   width: 10px;
   height: 10px;
